@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 06 — AWS DevOps & CI/CD Pipeline</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+      padding: 48px 20px;
+    }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(34, 197, 94, 0.15);
+      color: #22c55e;
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.65rem; }
+    p { color: #cbd5e1; line-height: 1.6; }
+    .stages {
+      display: flex;
+      gap: 12px;
+      margin: 22px 0;
+      flex-wrap: wrap;
+    }
+    .stage {
+      flex: 1;
+      min-width: 170px;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 14px;
+    }
+    .stage strong { color: #38bdf8; display: block; margin-bottom: 4px; }
+    .meta {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #334155;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">CI/CD Pipeline Active — Version 1.0</span>
+    <h1>AWS DevOps & CI/CD Automated Deployment</h1>
+    <p>Deployed automatically via <strong>GitHub → AWS CodePipeline → AWS CodeBuild → Amazon S3</strong> in <code>eu-west-1</code>.</p>
+
+    <div class="stages">
+      <div class="stage">
+        <strong>1. Source Stage</strong>
+        GitHub Repository (<code>main</code> branch) triggers webhook on push.
+      </div>
+      <div class="stage">
+        <strong>2. Build Stage</strong>
+        AWS CodeBuild validates HTML & prepares deployment artifacts.
+      </div>
+      <div class="stage">
+        <strong>3. Deploy Stage</strong>
+        AWS CodePipeline deploys static artifacts directly to Amazon S3.
+      </div>
+    </div>
+
+    <div class="meta">
+      <strong>Intern:</strong> Avinash lone (ID: CDS/INTERN/262428) • <strong>Organization:</strong> Codomax Digital Solutions
+    </div>
+  </div>
+</body>
+</html>
