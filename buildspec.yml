@@ -1,0 +1,14 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Starting CI build phase for Codomax Module 06..."
+  build:
+    commands:
+      - echo "Validating index.html exists..."
+      - test -f index.html
+      - echo "Build validation succeeded!"
+artifacts:
+  files:
+    - index.html
